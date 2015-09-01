@@ -1,0 +1,1 @@
+* [Information on message i/o between shiny/R and JS scripts](https://ryouready.wordpress.com/2013/11/20/sending-data-from-client-to-server-and-back-using-shiny/)
